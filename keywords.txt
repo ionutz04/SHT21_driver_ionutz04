@@ -1,0 +1,25 @@
+# Syntax Highlighting for Arduino IDE
+# Keywords for SHT21 Temperature and Humidity Sensor Library
+
+# KEYWORD1 - Structure types and main keywords (ORANGE)
+sht21_measurements_t	KEYWORD1
+TickType_t	KEYWORD1
+i2c_port_t	KEYWORD1
+esp_err_t	KEYWORD1
+
+# KEYWORD2 - Functions (BROWN/TAN)
+sht21_init	KEYWORD2
+sht21_read	KEYWORD2
+i2c_master_init	KEYWORD2
+
+# KEYWORD3 - Constants (ORANGE with darker shade)
+SHT21_ADDRESS	LITERAL1
+I2C_NUM_0	LITERAL1
+I2C_NUM_1	LITERAL1
+ESP_OK	LITERAL1
+ESP_FAIL	LITERAL1
+ESP_ERR_INVALID_ARG	LITERAL1
+
+# Comments
+#	COMMENT1
+//	COMMENT2
