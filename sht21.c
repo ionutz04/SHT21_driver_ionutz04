@@ -115,6 +115,7 @@ esp_err_t sht21_read(sht21_measurements_t* out){
 
     out->humidity = humidity;
     out->temperature = temperature;
+    return ESP_OK;
 }
 
 #endif
